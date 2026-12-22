@@ -1,6 +1,4 @@
-/* =================================
-   MODULE 1: VARIABLES AND SCOPE
-================================= */
+/* MODULE 1: VARIABLES AND SCOPE*/
 
 const canteenName = "RGUKT Canteen";
 const gstRate = 5;
@@ -49,9 +47,8 @@ function exploreScope() {
 }
 
 
-/* =================================
-   MODULE 2: FUNCTIONS
-================================= */
+/* 
+   MODULE 2: FUNCTIONS*/
 
 // Function declaration
 function calculateTotal(price, quantity) {
@@ -121,9 +118,8 @@ function orderMessage() {
 }
 
 
-/* =================================
-   MODULE 3: JAVASCRIPT EVENTS
-================================= */
+/*MODULE 3: JAVASCRIPT EVENTS
+ */
 
 // Mouse events
 const mouseBtn = document.getElementById("mouseBtn");
@@ -167,9 +163,7 @@ document.getElementById("demoForm").addEventListener(
 );
 
 
-/* =================================
-   MODULE 4: EVENT TRIGGERS
-================================= */
+/*  MODULE 4: EVENT TRIGGERS*/
 
 // Inline event
 function inlineEvent() {
@@ -242,9 +236,7 @@ document.addEventListener("orderPlaced", function(event) {
 });
 
 
-/* =================================
-   MODULE 5: POPUP BOXES
-================================= */
+/*  MODULE 5: POPUP BOXES*/
 
 // Alert
 function showAlert() {
@@ -267,10 +259,6 @@ function showPrompt() {
         name ? "Welcome " + name : "No name entered";
 }
 
-
-/* =================================
-   MINI APPLICATION: FOOD CART
-================================= */
 
 
 // Add food to cart
@@ -402,9 +390,7 @@ document.getElementById("cartItems").addEventListener(
 );
 
 
-/* =================================
-   FOOD SEARCH
-================================= */
+/*  FOOD SEARCH*/
 
 document.getElementById("searchFood").addEventListener(
     "input",
@@ -425,9 +411,9 @@ document.getElementById("searchFood").addEventListener(
 );
 
 
-/* =================================
+/* 
    FINAL BILL AND ORDER
-================================= */
+ */
 
 function placeOrder() {
 
@@ -471,9 +457,7 @@ function placeOrder() {
 }
 
 
-/* =================================
-   WINDOW EVENTS
-================================= */
+/* WINDOW EVENTS*/
 
 window.addEventListener("resize", function() {
     console.log("Window resized");

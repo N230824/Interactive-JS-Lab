@@ -47,7 +47,7 @@ nav a:hover {
     color: #e3bd83;
 }
 
-/* HOME WELCOME SECTION */
+
 .home-section {
     display: flex;
     align-items: center;
@@ -57,7 +57,7 @@ nav a:hover {
     min-height: 500px;
 }
 
-/* WELCOME TEXT */
+
 .welcome-content {
     flex: 1;
 }
@@ -81,7 +81,7 @@ nav a:hover {
     margin-bottom: 25px;
 }
 
-/* EXPLORE BUTTON */
+
 .explore-btn {
     display: inline-block;
     background-color: #642630;
@@ -96,7 +96,7 @@ nav a:hover {
     color: #421923;
 }
 
-/* HOME IMAGE */
+
 .welcome-image {
     flex: 1;
     text-align: center;
@@ -111,7 +111,7 @@ nav a:hover {
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
 }
 
-/* MOBILE RESPONSIVE */
+
 @media (max-width: 768px) {
     .home-section {
         flex-direction: column;
