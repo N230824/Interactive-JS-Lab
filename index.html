@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Bites | Canteen Ordering</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h2>🍽 YumSpot</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#variables">Variables</a>
+        <a href="#functions">Functions</a>
+        <a href="#events">Events</a>
+        <a href="#triggers">Triggers</a>
+        <a href="#popups">Popups</a>
+        <a href="#menu">Food Menu</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="home-section">
+    <div class="welcome-content">
+        <h1>Welcome to YumSpot</h1>
+        <h2>Fresh Food, Happy Campus!</h2>
+        <p>Enjoy delicious food at your campus canteen.</p>
+        <a href="#menu" class="btn">Explore Menu</a>
+    </div>
+    <div class="welcome-image">
+        <img src="https://png.pngtree.com/png-vector/20240720/ourmid/pngtree-restaurant-and-food-logo-vector-png-image_13142307.png" alt="delicious food at YumSpot"> 
+    </div>
+</section>
+
+<!-- VARIABLES -->
+<section id="variables">
+    <h1>JavaScript Variables & Scope</h1>
+    <p>Variables store information in JavaScript.</p>
+
+    <div class="card">
+        <h3>Variable Types</h3>
+        <p>var – Function scoped variable</p>
+        <p>let – Block scoped variable</p>
+        <p>const – Constant variable</p>
+
+        <button onclick="exploreScope()">Explore Variable Scope</button>
+        <pre id="scopeOutput"></pre>
+    </div>
+</section>
+
+<!-- FUNCTIONS -->
+<section id="functions">
+    <h1>JavaScript Functions</h1>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Function Declaration</h3>
+            <button onclick="functionDeclaration()">Execute</button>
+        </div>
+
+        <div class="card">
+            <h3>Function Expression</h3>
+            <button onclick="functionExpression()">Execute</button>
+        </div>
+
+        <div class="card">
+            <h3>Arrow Function</h3>
+            <button onclick="arrowFunction()">Execute</button>
+        </div>
+
+        <div class="card">
+            <h3>Anonymous Function</h3>
+            <button id="anonymousBtn">Execute</button>
+        </div>
+
+        <div class="card">
+            <h3>IIFE Function</h3>
+            <button onclick="runIIFE()">Execute</button>
+        </div>
+    </div>
+
+    <pre id="functionOutput"></pre>
+</section>
+
+<!-- EVENTS -->
+<section id="events">
+    <h1>JavaScript Events</h1>
+
+    <div class="card">
+        <h3>Mouse Events</h3>
+        <button id="mouseBtn">Move Mouse / Click Me</button>
+
+        <h3>Keyboard Events</h3>
+        <input type="text" id="keyInput" placeholder="Press any key">
+        <p id="keyOutput"></p>
+
+        <h3>Form Events</h3>
+        <form id="demoForm">
+            <input type="text" id="studentName" placeholder="Enter name" required>
+            <button type="submit">Submit</button>
+        </form>
+        <p id="formOutput"></p>
+    </div>
+</section>
+
+<!-- EVENT TRIGGERS -->
+<section id="triggers">
+    <h1>JavaScript Event Triggers</h1>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Inline Event</h3>
+            <button onclick="inlineEvent()">Trigger Event</button>
+        </div>
+
+        <div class="card">
+            <h3>DOM Event Property</h3>
+            <button id="domBtn">DOM Event</button>
+        </div>
+
+        <div class="card">
+            <h3>addEventListener()</h3>
+            <button id="listenerBtn">Add Listener</button>
+            <button id="removeBtn">Remove Listener</button>
+        </div>
+
+        <div class="card">
+            <h3>Programmatic Event</h3>
+            <button id="actualAddBtn">Add Sample Item</button>
+            <button id="autoAddBtn">Auto Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <h3>Custom Event</h3>
+            <button id="customBtn">Generate Custom Event</button>
+        </div>
+    </div>
+
+    <p id="triggerOutput"></p>
+</section>
+
+<!-- POPUPS -->
+<section id="popups">
+    <h1>JavaScript Popup Boxes</h1>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Alert Box</h3>
+            <button onclick="showAlert()">Alert</button>
+        </div>
+
+        <div class="card">
+            <h3>Confirm Box</h3>
+            <button onclick="showConfirm()">Confirm</button>
+        </div>
+
+        <div class="card">
+            <h3>Prompt Box</h3>
+            <button onclick="showPrompt()">Enter Name</button>
+        </div>
+    </div>
+
+    <p id="popupOutput"></p>
+</section>
+
+<!-- FOOD MENU -->
+<section id="menu">
+    <h1>Our Food Menu</h1>
+    <p>Select your favourite food and add it to your cart.</p>
+
+    <input type="text" id="searchFood" placeholder="Search food items...">
+
+    <div class="food-container" id="foodContainer">
+
+    <!-- Veg Fried Rice -->
+    <div class="food-card" data-name="Veg Fried Rice">
+        <img src="https://cupofyum.com/uploads/images/000/194/657/194657-chicken-fried-rice-ea1ef00cf2f5eeb2abb78fdfd001130f.webp" alt=" Fried Rice">
+        <h3> Fried Rice</h3>
+        <p>₹80</p>
+        <button class="addBtn" data-food="Veg Fried Rice">
+            Add to Cart
+        </button>
+    </div>
+
+    <!-- Chicken Biryani -->
+    <div class="food-card" data-name="Chicken Biryani">
+        <img src="https://static.vecteezy.com/system/resources/previews/067/290/963/large_2x/delicious-biryani-plate-with-fresh-chicken-leg-and-basmati-rice-wallpaper-free-photo.jpg" alt="Chicken Biryani">
+        <h3>Chicken Biryani</h3>
+        <p>₹150</p>
+        <button class="addBtn" data-food="Chicken Biryani">
+            Add to Cart
+        </button>
+    </div>
+
+    <!-- Masala Dosa -->
+    <div class="food-card" data-name="Masala Dosa">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.MAynWGOf9DXp_5BLescHIgHaEJ?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Masala Dosa">
+        <h3>Masala Dosa</h3>
+        <p>₹60</p>
+        <button class="addBtn" data-food="Masala Dosa">
+            Add to Cart
+        </button>
+    </div>
+
+    <!-- Sandwich -->
+    <div class="food-card" data-name="Sandwich">
+        <img src="https://www.favfamilyrecipes.com/wp-content/uploads/2025/01/Club-Sandwich-with-Wheat-Bread-side-view.jpg" alt="Sandwich">
+        <h3>Sandwich</h3>
+        <p>₹50</p>
+        <button class="addBtn" data-food="Sandwich">
+            Add to Cart
+        </button>
+    </div>
+
+    <!-- Fresh Juice -->
+    <div class="food-card" data-name="Fresh Juice">
+        <img src="https://storage.googleapis.com/jm-gcp-bethestory-p-12po-bucket/uploads/2020/11/fresh-fruit-juice.jpg" alt="Fresh Juice">
+        <h3>Fresh Juice</h3>
+        <p>₹40</p>
+        <button class="addBtn" data-food="Fresh Juice">
+            Add to Cart
+        </button>
+    </div>
+    <div class="food-card" data-name="Pizza">
+        <img src="https://cdn.pixabay.com/photo/2020/05/17/04/22/pizza-5179939_1280.jpg" alt="pizza">
+        <h3>Pizza</h3>
+        <p>₹89</p> 
+        <button class="addBtn" data-name="Pizza" >Add to cart</button>
+
+    </div>
+
+</div>
+
+    <!-- SHOPPING CART -->
+    <div class="cart">
+        <h2>🛒 Shopping Cart</h2>
+
+        <div id="cartItems">
+            <p>Your cart is empty.</p>
+        </div>
+
+        <h3>Subtotal: ₹<span id="subtotal">0</span></h3>
+        <h3>GST (5%): ₹<span id="gst">0</span></h3>
+        <h3>Discount (10%): ₹<span id="discount">0</span></h3>
+
+        <h2>Final Bill: ₹<span id="total">0</span></h2>
+
+        <button onclick="placeOrder()">Place Order</button>
+    </div>
+</section>
+
+<footer>
+    <h2>Campus Bites</h2>
+    <p>Interactive JavaScript Lab Task – 03</p>
+    <p>© 2026 Campus Canteen</p>
+</footer>
+
+</body>
+</html>
