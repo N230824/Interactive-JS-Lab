@@ -468,5 +468,142 @@ window.addEventListener("load", function() {
 });
 
 document.addEventListener("DOMContentLoaded", function() {
-    console.log("DOM Content Loaded");
+    console.log("DOM Content Loaded")});
+
+    /* PARTICLES.JS ANIMATION */
+
+/* PARTICLES.JS ANIMATION */
+
+particlesJS("particles-js", {
+
+    "particles": {
+
+        "number": {
+            "value": 250,
+            "density": {
+                "enable": true,
+                "value_area": 800
+            }
+        },
+
+        "color": {
+            "value": "#df1a3a"
+        },
+
+        "shape": {
+            "type": "circle"
+        },
+
+        "opacity": {
+            "value": 0.6,
+            "random": true
+        },
+
+        "size": {
+            "value": 4,
+            "random": true
+        },
+
+        "line_linked": {
+            "enable": false,
+            "distance": 150,
+            "color": "#c58399",
+            "opacity": 0.4,
+            "width": 1
+        },
+
+        "move": {
+            "enable": true,
+            "speed": 2,
+            "direction": "bottom",
+            "random": true,
+            "straight": false,
+            "out_mode": "out"
+        }
+    },
+
+    "interactivity": {
+
+        "detect_on": "canvas",
+
+        "events": {
+            "onhover": {
+                "enable": true,
+                "mode": "grab"
+            },
+
+            "onclick": {
+                "enable": true,
+                "mode": "push"
+            },
+
+            "resize": true
+        },
+
+        "modes": {
+
+            "grab": {
+                "distance": 140,
+                "line_linked": {
+                    "opacity": 1
+                }
+            },
+
+            "push": {
+                "particles_nb": 4
+            }
+        }
+    },
+
+    "retina_detect": true
+
+});
+
+
+gsap.from(".welcome-content h1", {
+    x: -100,
+    opacity: 0,
+    duration: 1.5,
+    ease: "power2.out"
+});
+
+gsap.from(".welcome-content h2", {
+    x: -100,
+    opacity: 0,
+    duration: 1.5,
+    delay: 0.5,
+    ease: "power2.out"
+});
+
+gsap.from(".welcome-content p", {
+    y: 30,
+    opacity: 0,
+    duration: 1.5,
+    delay: 1,
+    ease: "power2.out"
+});
+
+gsap.from(".explore-btn", {
+    y: 30,
+    opacity: 0,
+    scale: 0.8,
+    duration: 1,
+    delay: 1.5,
+    ease: "back.out(1.7)"
+});
+
+gsap.from(".welcome-image", {
+    x: 100,
+    opacity: 0,
+    duration: 2,
+    delay: 0.5,
+    ease: "power2.out"
+});
+vanillaTilt.init(document.querySelectorAll(".food-card"),
+{
+    max:15,
+    speed:400,
+    glare:true,
+    "max-glare":0.3,
+    scale:1.03
 });

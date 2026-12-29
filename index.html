@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Campus Bites | Canteen Ordering</title>
     <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js" defer></script>
     <script src="script.js" defer></script>
 </head>
 <body>
@@ -24,6 +27,7 @@
 
 
 <section id="home" class="home-section">
+    <div id="particles-js"></div>
     <div class="welcome-content">
         <h1>Welcome to YumSpot</h1>
         <h2>Fresh Food, Happy Campus!</h2>
@@ -175,7 +179,12 @@
     <div class="food-container" id="foodContainer">
 
     <!-- Veg Fried Rice -->
-    <div class="food-card" data-name="Veg Fried Rice">
+    <div class="food-card" data-name="Veg Fried Rice"
+                     data-tilt
+                    data-tilt-max="15"
+                    data-tilt-speed="400"
+                    data-tilt-glare="true"
+                    data-tilt-max-glare="0.3">
         <img src="https://cupofyum.com/uploads/images/000/194/657/194657-chicken-fried-rice-ea1ef00cf2f5eeb2abb78fdfd001130f.webp" alt=" Fried Rice">
         <h3> Fried Rice</h3>
         <p>₹80</p>
@@ -185,7 +194,12 @@
     </div>
 
     
-    <div class="food-card" data-name="Chicken Biryani">
+    <div class="food-card" data-name="Chicken Biryani"
+                 data-tilt
+                data-tilt-max="15"
+                data-tilt-speed="400"
+                data-tilt-glare="true"
+                data-tilt-max-glare="0.3">
         <img src="https://static.vecteezy.com/system/resources/previews/067/290/963/large_2x/delicious-biryani-plate-with-fresh-chicken-leg-and-basmati-rice-wallpaper-free-photo.jpg" alt="Chicken Biryani">
         <h3>Chicken Biryani</h3>
         <p>₹150</p>
@@ -195,7 +209,12 @@
     </div>
 
    
-    <div class="food-card" data-name="Masala Dosa">
+    <div class="food-card" data-name="Masala Dosa"
+          data-tilt
+            data-tilt-max="15"
+            data-tilt-speed="400"
+            data-tilt-glare="true"
+            data-tilt-max-glare="0.3">
         <img src="https://tse3.mm.bing.net/th/id/OIP.MAynWGOf9DXp_5BLescHIgHaEJ?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Masala Dosa">
         <h3>Masala Dosa</h3>
         <p>₹60</p>
@@ -205,7 +224,12 @@
     </div>
 
    
-    <div class="food-card" data-name="Sandwich">
+    <div class="food-card" data-name="Sandwich"
+                data-tilt
+            data-tilt-max="15"
+            data-tilt-speed="400"
+            data-tilt-glare="true"
+            data-tilt-max-glare="0.3">
         <img src="https://www.favfamilyrecipes.com/wp-content/uploads/2025/01/Club-Sandwich-with-Wheat-Bread-side-view.jpg" alt="Sandwich">
         <h3>Sandwich</h3>
         <p>₹50</p>
@@ -215,7 +239,12 @@
     </div>
 
    
-    <div class="food-card" data-name="Fresh Juice">
+    <div class="food-card" data-name="Fresh Juice"
+             data-tilt
+            data-tilt-max="15"
+            data-tilt-speed="400"
+            data-tilt-glare="true"
+            data-tilt-max-glare="0.3">
         <img src="https://storage.googleapis.com/jm-gcp-bethestory-p-12po-bucket/uploads/2020/11/fresh-fruit-juice.jpg" alt="Fresh Juice">
         <h3>Fresh Juice</h3>
         <p>₹40</p>
@@ -223,7 +252,12 @@
             Add to Cart
         </button>
     </div>
-    <div class="food-card" data-name="Pizza">
+    <div class="food-card" data-name="Pizza"
+            data-tilt
+            data-tilt-max="15"
+            data-tilt-speed="400"
+            data-tilt-glare="true"
+            data-tilt-max-glare="0.3">
         <img src="https://cdn.pixabay.com/photo/2020/05/17/04/22/pizza-5179939_1280.jpg" alt="pizza">
         <h3>Pizza</h3>
         <p>₹89</p> 
